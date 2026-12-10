@@ -3,7 +3,7 @@
         "export_format_version": "v2.0.2",
         "version_label": "current",
         "end_of_life_date": null,
-        "export_date": "2026-12-09 00:30:13 UTC"
+        "export_date": "2026-12-10 00:30:06 UTC"
     },
     "records": {
         "333": [
@@ -65,7 +65,7 @@
                 "person_id": "2018VICH01",
                 "name": "Ivaylo Vichev",
                 "gender": "MALE",
-                "result": 5086,
+                "result": 4584,
                 "event": "555",
                 "result_type": "SINGLE"
             },
@@ -73,7 +73,7 @@
                 "person_id": "2018VICH01",
                 "name": "Ivaylo Vichev",
                 "gender": "MALE",
-                "result": 5329,
+                "result": 5036,
                 "event": "555",
                 "result_type": "AVERAGE"
             }
@@ -83,7 +83,7 @@
                 "person_id": "2018VICH01",
                 "name": "Ivaylo Vichev",
                 "gender": "MALE",
-                "result": 9217,
+                "result": 8775,
                 "event": "666",
                 "result_type": "SINGLE"
             },
@@ -91,17 +91,17 @@
                 "person_id": "2018VICH01",
                 "name": "Ivaylo Vichev",
                 "gender": "MALE",
-                "result": 9552,
+                "result": 9048,
                 "event": "666",
                 "result_type": "AVERAGE"
             }
         ],
         "777": [
             {
-                "person_id": "2022BARU03",
-                "name": "Ognian Baruh",
+                "person_id": "2018VICH01",
+                "name": "Ivaylo Vichev",
                 "gender": "MALE",
-                "result": 17016,
+                "result": 13584,
                 "event": "777",
                 "result_type": "SINGLE"
             },
@@ -109,7 +109,7 @@
                 "person_id": "2018VICH01",
                 "name": "Ivaylo Vichev",
                 "gender": "MALE",
-                "result": 17568,
+                "result": 14199,
                 "event": "777",
                 "result_type": "AVERAGE"
             }
@@ -171,7 +171,7 @@
                 "person_id": "2022RICH11",
                 "name": "Alexander Richetta",
                 "gender": "MALE",
-                "result": 1044,
+                "result": 1004,
                 "event": "333oh",
                 "result_type": "AVERAGE"
             }
@@ -199,7 +199,7 @@
                 "person_id": "2022HADZ01",
                 "name": "Victor Hadzhibeev",
                 "gender": "MALE",
-                "result": 4486,
+                "result": 4407,
                 "event": "minx",
                 "result_type": "SINGLE"
             },
@@ -217,7 +217,7 @@
                 "person_id": "2023DIMI05",
                 "name": "Aleksandar Dimitrov",
                 "gender": "MALE",
-                "result": 164,
+                "result": 133,
                 "event": "pyram",
                 "result_type": "SINGLE"
             },
